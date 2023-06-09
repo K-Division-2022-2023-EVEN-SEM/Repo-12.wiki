@@ -1,8 +1,8 @@
-# MOTOR SIZING AND BATTERY SIZING
+
 
 ## Motor sizing 
 
-2 Servo motors are required for our course project.
+
 
 Volume = Mass/Density 
 
@@ -68,3 +68,9 @@ Torque   = 6.4141(N) * 0.02(m)
 
          =  0.192423 * 100 /9.8
          = 1.9635 kg.cm
+
+
+## Battery sizing 
+
+we need 2 servo motors for our course project.
+|Si.NO|component|Quantity|Operating voltage |Operating current|
