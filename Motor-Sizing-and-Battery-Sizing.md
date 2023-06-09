@@ -73,4 +73,19 @@ Torque   = 6.4141(N) * 0.02(m)
 ## Battery sizing 
 
 we need 2 servo motors for our course project.
-|Si.NO|component|Quantity|Operating voltage |Operating current|
+
+
+|Si.NO|component|Quantity|Operating voltage|Operating current|
+|-----|---------|--------|-----------------|-----------------|
+|1.|Servo Motor| 2 | 5V | 650 mA |
+
+operating current in Servo motor = 650mA *2 
+                                 = 1300 mA
+
+
+Therefore,
+
+Total current in Stepper motor=1300mA = 1.3 A
+
+Therefore, we will be using  adapter of 5V 2A configuration for servo motor.
+
